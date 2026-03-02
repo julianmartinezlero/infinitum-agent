@@ -1,0 +1,8 @@
+mysql-connector-python
+python-dotenv
+sqlalchemy
+mariadb
+pandas
+sqlalchemy[asyncio]
+aiomysql
+pyarrow

@@ -1,0 +1,8 @@
+./venv
+.env
+dist
+build
+*.log
+*.spec
+**/**.pyc
+venv
